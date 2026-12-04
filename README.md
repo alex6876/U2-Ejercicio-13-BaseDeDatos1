@@ -160,3 +160,6 @@ El sistema modela una estructura de datos relacional para la gestión operativa 
 
 
 * Durante la vigencia de un contrato de alquiler se pueden registrar uno o más siniestros o incidentes. Cada siniestro queda vinculado a un único contrato de renta.
+
+
+<img width="960" height="1280" alt="13" src="https://github.com/user-attachments/assets/7cb163d3-2184-4ec5-99d0-0bfccc0c26d6" />
